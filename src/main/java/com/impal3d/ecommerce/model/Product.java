@@ -2,7 +2,6 @@
 package com.impal3d.ecommerce.model;
 
 import jakarta.persistence.*;
-
 import java.math.BigDecimal;
 
 @Entity
