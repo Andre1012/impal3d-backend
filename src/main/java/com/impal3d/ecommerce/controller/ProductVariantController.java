@@ -1,5 +1,8 @@
 package com.impal3d.ecommerce.controller;
 
+import com.impal3d.ecommerce.DTO.ProductVariantRequest;
+import com.impal3d.ecommerce.DTO.ProductVariantResponse;
+import com.impal3d.ecommerce.service.ProductVariantService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
