@@ -22,6 +22,16 @@ public class ApiExceptionHandler {
                 .body(Map.of("error", e.getMessage()));
     }
 
+    // Manejo de error 404: artículo de pedido no encontrado
+    @ExceptionHandler(OrderItemNotFoundException.class)
+    public ResponseEntity<Map<String, String>> orderItemNotFound(
+            OrderItemNotFoundException e) {
+
+        return ResponseEntity
+                .status(404)
+                .body(Map.of("error", e.getMessage()));
+    }
+
     // Manejo de error 400: datos inválidos
     @ExceptionHandler(MethodArgumentNotValidException.class)
     public ResponseEntity<Map<String, String>> invalid(
