@@ -1,0 +1,11 @@
+package com.impal3d.ecommerce.exception;
+
+import org.springframework.http.HttpStatus;
+import org.springframework.web.bind.annotation.ResponseStatus;
+
+@ResponseStatus(HttpStatus.NOT_FOUND)
+public class ThemeNotFoundException extends RuntimeException {
+    public ThemeNotFoundException(Integer id) {
+        super("Temática con id " + id + " no encontrada");
+    }
+}
