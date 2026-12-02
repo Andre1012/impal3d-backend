@@ -6,7 +6,7 @@ import java.time.LocalDateTime;
 
 
 @Entity
-@Table(name = "review") // Tabla en la BD
+@Table(name = "reviews") // Tabla en la BD
 public class Review {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
